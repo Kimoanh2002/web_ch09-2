@@ -1,0 +1,65 @@
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 90%;
+    margin: 0;
+    padding: 0;
+    background: none; /* không nền */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    color: #333;
+}
+
+
+.container {
+    padding: 2em;
+    border-radius: 0;   /* bỏ bo góc */
+    border: none;       /* bỏ viền */
+    box-shadow: none;   /* bỏ đổ bóng */
+}
+
+/* Tiêu đề */
+h1 {
+    font-size: 150%;
+    color: #0066cc;
+    margin-bottom: .8em;
+    text-align: center;
+    font-family: "Georgia", serif;
+}
+
+br {
+    clear: both;
+}
+
+#quantity {
+    width: 2em;
+}
+
+/* Bảng */
+table {
+    border: 1px solid #555;
+    border-collapse: collapse;
+    width: 50em;
+    margin: 1em auto;
+}
+th {
+    background-color: #0066cc;
+    color: white;
+    font-weight: bold;
+}
+th, td {
+    border: 1px solid #555;
+    text-align: left;
+    padding: .6em;
+}
+.right {
+    text-align: right;
+}
+
+
+form {
+    text-align: center;
+    margin: 0.5em 0;
+}
